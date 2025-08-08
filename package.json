@@ -1,0 +1,40 @@
+{
+  "name": "sole-syndicate",
+  "version": "1.0.0",
+  "description": "Sole Syndicate - Professional Brand Building for Aspiring Models",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@headlessui/react": "^1.7.17",
+    "@stripe/stripe-js": "^7.7.0",
+    "@supabase/supabase-js": "^2.53.0",
+    "@types/uuid": "^10.0.0",
+    "autoprefixer": "^10.4.16",
+    "clsx": "^2.0.0",
+    "framer-motion": "^10.16.0",
+    "lucide-react": "^0.292.0",
+    "next": "^14.0.0",
+    "postcss": "^8.4.31",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-hook-form": "^7.47.0",
+    "resend": "^4.8.0",
+    "stripe": "^18.4.0",
+    "tailwindcss": "^3.3.0",
+    "uuid": "^11.1.0",
+    "zustand": "^4.4.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "eslint": "^8.51.0",
+    "eslint-config-next": "^14.0.0",
+    "typescript": "^5.2.0"
+  }
+}
